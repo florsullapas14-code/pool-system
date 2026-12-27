@@ -1,0 +1,42 @@
+.login {
+  max-width: 380px;
+  margin: 8vh auto;
+}
+
+.login h1 {
+  letter-spacing: .08em;
+  font-size: 1.8rem;
+}
+
+.login form {
+  display: grid;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: .85rem;
+}
+
+.row label {
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  font-weight: 400;
+  align-items: center;
+}
+
+.login .btn {
+  width: 100%;
+  margin-top: 4px;
+}
+
+#err {
+  color: #b00020;
+  font-weight: 600;
+  min-height: 1.4em;
+  text-align: center;
+}

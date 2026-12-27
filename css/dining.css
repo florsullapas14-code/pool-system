@@ -1,0 +1,39 @@
+/* Dining page */
+.split {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 2fr 1fr;
+}
+
+.list {
+  display: grid;
+  gap: 12px;
+}
+
+.item {
+  background: #fff;
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  text-align: left;
+}
+
+.item b {
+  display: block;
+}
+
+.item small {
+  color: var(--muted);
+}
+
+.item .ico {
+  font-size: 1.8rem;
+}
+
+@media(max-width: 760px) {
+  .split {
+    grid-template-columns: 1fr;
+  }
+}
